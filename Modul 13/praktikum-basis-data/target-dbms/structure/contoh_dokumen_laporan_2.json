@@ -1,0 +1,26 @@
+{
+  "id_laporan": 2,
+  "deskripsi_kerusakan": "Proyektor tidak menyala",
+  "foto_bukti": null,
+  "tanggal_lapor": { "$date": "2026-11-04T06:01:07Z" },
+  "tingkat_urgensi": "Sedang",
+  "id_pengguna": 2,
+  "id_fasilitas": 2,
+  "perbaikan": [
+    {
+      "id_perbaikan": 1,
+      "tanggal_mulai": null,
+      "tanggal_selesai": { "$date": "2026-11-04T06:02:16Z" },
+      "biaya_jasa": 100000.0,
+      "status_penanganan": "Selesai",
+      "id_teknisi": 1,
+      "pemakaian_suku_cadang": []
+    }
+  ],
+  "penilaian": {
+    "id_penilaian": 1,
+    "rating": 5,
+    "komentar": "Perbaikan cepat dan rapi",
+    "tanggal_penilaian": { "$date": "2026-11-04T06:18:27Z" }
+  }
+}
