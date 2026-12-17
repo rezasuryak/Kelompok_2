@@ -1,0 +1,5174 @@
+[{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ba7"
+  },
+  "id_laporan": 1,
+  "deskripsi_kerusakan": "AC tidak dingin",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T05:59:45.000Z"
+  },
+  "tingkat_urgensi": "Tinggi",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [
+    {
+      "id_perbaikan": 1,
+      "tanggal_mulai": {
+        "$date": "2026-11-04T05:59:45.000Z"
+      },
+      "tanggal_selesai": null,
+      "biaya_jasa": 200000,
+      "status_penanganan": "Diproses",
+      "id_teknisi": 1,
+      "pemakaian_suku_cadang": [
+        {
+          "id_suku_cadang": 1,
+          "jumlah": 2,
+          "harga_saat_pakai": 150000
+        },
+        {
+          "id_suku_cadang": 2,
+          "jumlah": 5,
+          "harga_saat_pakai": 8000
+        }
+      ]
+    }
+  ],
+  "penilaian": null
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ba8"
+  },
+  "id_laporan": 2,
+  "deskripsi_kerusakan": "Proyektor tidak menyala",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:01:07.000Z"
+  },
+  "tingkat_urgensi": "Sedang",
+  "id_pengguna": 2,
+  "id_fasilitas": 2,
+  "perbaikan": [
+    {
+      "id_perbaikan": 1,
+      "tanggal_mulai": null,
+      "tanggal_selesai": {
+        "$date": "2026-11-04T06:02:16.000Z"
+      },
+      "biaya_jasa": 100000,
+      "status_penanganan": "Selesai",
+      "id_teknisi": 1,
+      "pemakaian_suku_cadang": []
+    }
+  ],
+  "penilaian": {
+    "id_penilaian": 1,
+    "rating": 5,
+    "komentar": "Perbaikan cepat dan rapi",
+    "tanggal_penilaian": {
+      "$date": "2026-11-04T06:18:27.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ba9"
+  },
+  "id_laporan": 3,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581baa"
+  },
+  "id_laporan": 4,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bab"
+  },
+  "id_laporan": 5,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bac"
+  },
+  "id_laporan": 6,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bad"
+  },
+  "id_laporan": 7,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bae"
+  },
+  "id_laporan": 8,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581baf"
+  },
+  "id_laporan": 9,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bb0"
+  },
+  "id_laporan": 10,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bb1"
+  },
+  "id_laporan": 11,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bb2"
+  },
+  "id_laporan": 12,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bb3"
+  },
+  "id_laporan": 13,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bb4"
+  },
+  "id_laporan": 14,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bb5"
+  },
+  "id_laporan": 15,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bb6"
+  },
+  "id_laporan": 16,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bb7"
+  },
+  "id_laporan": 17,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bb8"
+  },
+  "id_laporan": 18,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bb9"
+  },
+  "id_laporan": 19,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bba"
+  },
+  "id_laporan": 20,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bbb"
+  },
+  "id_laporan": 21,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bbc"
+  },
+  "id_laporan": 22,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bbd"
+  },
+  "id_laporan": 23,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bbe"
+  },
+  "id_laporan": 24,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bbf"
+  },
+  "id_laporan": 25,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bc0"
+  },
+  "id_laporan": 26,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bc1"
+  },
+  "id_laporan": 27,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bc2"
+  },
+  "id_laporan": 28,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bc3"
+  },
+  "id_laporan": 29,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bc4"
+  },
+  "id_laporan": 30,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bc5"
+  },
+  "id_laporan": 31,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bc6"
+  },
+  "id_laporan": 32,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bc7"
+  },
+  "id_laporan": 33,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bc8"
+  },
+  "id_laporan": 34,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bc9"
+  },
+  "id_laporan": 35,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bca"
+  },
+  "id_laporan": 36,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bcb"
+  },
+  "id_laporan": 37,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bcc"
+  },
+  "id_laporan": 38,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bcd"
+  },
+  "id_laporan": 39,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bce"
+  },
+  "id_laporan": 40,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bcf"
+  },
+  "id_laporan": 41,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bd0"
+  },
+  "id_laporan": 42,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bd1"
+  },
+  "id_laporan": 43,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bd2"
+  },
+  "id_laporan": 44,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bd3"
+  },
+  "id_laporan": 45,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bd4"
+  },
+  "id_laporan": 46,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bd5"
+  },
+  "id_laporan": 47,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bd6"
+  },
+  "id_laporan": 48,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bd7"
+  },
+  "id_laporan": 49,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bd8"
+  },
+  "id_laporan": 50,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bd9"
+  },
+  "id_laporan": 51,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bda"
+  },
+  "id_laporan": 52,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bdb"
+  },
+  "id_laporan": 53,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bdc"
+  },
+  "id_laporan": 54,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bdd"
+  },
+  "id_laporan": 55,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bde"
+  },
+  "id_laporan": 56,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bdf"
+  },
+  "id_laporan": 57,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581be0"
+  },
+  "id_laporan": 58,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581be1"
+  },
+  "id_laporan": 59,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581be2"
+  },
+  "id_laporan": 60,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581be3"
+  },
+  "id_laporan": 61,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581be4"
+  },
+  "id_laporan": 62,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581be5"
+  },
+  "id_laporan": 63,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581be6"
+  },
+  "id_laporan": 64,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581be7"
+  },
+  "id_laporan": 65,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581be8"
+  },
+  "id_laporan": 66,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581be9"
+  },
+  "id_laporan": 67,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bea"
+  },
+  "id_laporan": 68,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581beb"
+  },
+  "id_laporan": 69,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bec"
+  },
+  "id_laporan": 70,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bed"
+  },
+  "id_laporan": 71,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bee"
+  },
+  "id_laporan": 72,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bef"
+  },
+  "id_laporan": 73,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bf0"
+  },
+  "id_laporan": 74,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bf1"
+  },
+  "id_laporan": 75,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bf2"
+  },
+  "id_laporan": 76,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bf3"
+  },
+  "id_laporan": 77,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bf4"
+  },
+  "id_laporan": 78,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bf5"
+  },
+  "id_laporan": 79,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bf6"
+  },
+  "id_laporan": 80,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bf7"
+  },
+  "id_laporan": 81,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bf8"
+  },
+  "id_laporan": 82,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bf9"
+  },
+  "id_laporan": 83,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bfa"
+  },
+  "id_laporan": 84,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bfb"
+  },
+  "id_laporan": 85,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bfc"
+  },
+  "id_laporan": 86,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bfd"
+  },
+  "id_laporan": 87,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bfe"
+  },
+  "id_laporan": 88,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581bff"
+  },
+  "id_laporan": 89,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c00"
+  },
+  "id_laporan": 90,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c01"
+  },
+  "id_laporan": 91,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c02"
+  },
+  "id_laporan": 92,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c03"
+  },
+  "id_laporan": 93,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c04"
+  },
+  "id_laporan": 94,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c05"
+  },
+  "id_laporan": 95,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c06"
+  },
+  "id_laporan": 96,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c07"
+  },
+  "id_laporan": 97,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c08"
+  },
+  "id_laporan": 98,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c09"
+  },
+  "id_laporan": 99,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c0a"
+  },
+  "id_laporan": 100,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c0b"
+  },
+  "id_laporan": 101,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c0c"
+  },
+  "id_laporan": 102,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c0d"
+  },
+  "id_laporan": 103,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c0e"
+  },
+  "id_laporan": 104,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c0f"
+  },
+  "id_laporan": 105,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c10"
+  },
+  "id_laporan": 106,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c11"
+  },
+  "id_laporan": 107,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c12"
+  },
+  "id_laporan": 108,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c13"
+  },
+  "id_laporan": 109,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c14"
+  },
+  "id_laporan": 110,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c15"
+  },
+  "id_laporan": 111,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c16"
+  },
+  "id_laporan": 112,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c17"
+  },
+  "id_laporan": 113,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c18"
+  },
+  "id_laporan": 114,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c19"
+  },
+  "id_laporan": 115,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c1a"
+  },
+  "id_laporan": 116,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c1b"
+  },
+  "id_laporan": 117,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c1c"
+  },
+  "id_laporan": 118,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c1d"
+  },
+  "id_laporan": 119,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c1e"
+  },
+  "id_laporan": 120,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c1f"
+  },
+  "id_laporan": 121,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c20"
+  },
+  "id_laporan": 122,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c21"
+  },
+  "id_laporan": 123,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c22"
+  },
+  "id_laporan": 124,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c23"
+  },
+  "id_laporan": 125,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c24"
+  },
+  "id_laporan": 126,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c25"
+  },
+  "id_laporan": 127,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c26"
+  },
+  "id_laporan": 128,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c27"
+  },
+  "id_laporan": 129,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c28"
+  },
+  "id_laporan": 130,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c29"
+  },
+  "id_laporan": 131,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c2a"
+  },
+  "id_laporan": 132,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c2b"
+  },
+  "id_laporan": 133,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c2c"
+  },
+  "id_laporan": 134,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c2d"
+  },
+  "id_laporan": 135,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c2e"
+  },
+  "id_laporan": 136,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c2f"
+  },
+  "id_laporan": 137,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c30"
+  },
+  "id_laporan": 138,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c31"
+  },
+  "id_laporan": 139,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c32"
+  },
+  "id_laporan": 140,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c33"
+  },
+  "id_laporan": 141,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c34"
+  },
+  "id_laporan": 142,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c35"
+  },
+  "id_laporan": 143,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c36"
+  },
+  "id_laporan": 144,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c37"
+  },
+  "id_laporan": 145,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c38"
+  },
+  "id_laporan": 146,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c39"
+  },
+  "id_laporan": 147,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c3a"
+  },
+  "id_laporan": 148,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c3b"
+  },
+  "id_laporan": 149,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c3c"
+  },
+  "id_laporan": 150,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c3d"
+  },
+  "id_laporan": 151,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c3e"
+  },
+  "id_laporan": 152,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c3f"
+  },
+  "id_laporan": 153,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c40"
+  },
+  "id_laporan": 154,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c41"
+  },
+  "id_laporan": 155,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c42"
+  },
+  "id_laporan": 156,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c43"
+  },
+  "id_laporan": 157,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c44"
+  },
+  "id_laporan": 158,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c45"
+  },
+  "id_laporan": 159,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c46"
+  },
+  "id_laporan": 160,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c47"
+  },
+  "id_laporan": 161,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c48"
+  },
+  "id_laporan": 162,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c49"
+  },
+  "id_laporan": 163,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c4a"
+  },
+  "id_laporan": 164,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c4b"
+  },
+  "id_laporan": 165,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c4c"
+  },
+  "id_laporan": 166,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c4d"
+  },
+  "id_laporan": 167,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c4e"
+  },
+  "id_laporan": 168,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c4f"
+  },
+  "id_laporan": 169,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c50"
+  },
+  "id_laporan": 170,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c51"
+  },
+  "id_laporan": 171,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c52"
+  },
+  "id_laporan": 172,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c53"
+  },
+  "id_laporan": 173,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c54"
+  },
+  "id_laporan": 174,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c55"
+  },
+  "id_laporan": 175,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c56"
+  },
+  "id_laporan": 176,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c57"
+  },
+  "id_laporan": 177,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c58"
+  },
+  "id_laporan": 178,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c59"
+  },
+  "id_laporan": 179,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c5a"
+  },
+  "id_laporan": 180,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c5b"
+  },
+  "id_laporan": 181,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c5c"
+  },
+  "id_laporan": 182,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c5d"
+  },
+  "id_laporan": 183,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c5e"
+  },
+  "id_laporan": 184,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c5f"
+  },
+  "id_laporan": 185,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c60"
+  },
+  "id_laporan": 186,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c61"
+  },
+  "id_laporan": 187,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c62"
+  },
+  "id_laporan": 188,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c63"
+  },
+  "id_laporan": 189,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c64"
+  },
+  "id_laporan": 190,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c65"
+  },
+  "id_laporan": 191,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c66"
+  },
+  "id_laporan": 192,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c67"
+  },
+  "id_laporan": 193,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c68"
+  },
+  "id_laporan": 194,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c69"
+  },
+  "id_laporan": 195,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c6a"
+  },
+  "id_laporan": 196,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c6b"
+  },
+  "id_laporan": 197,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c6c"
+  },
+  "id_laporan": 198,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c6d"
+  },
+  "id_laporan": 199,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c6e"
+  },
+  "id_laporan": 200,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c6f"
+  },
+  "id_laporan": 201,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c70"
+  },
+  "id_laporan": 202,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c71"
+  },
+  "id_laporan": 203,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c72"
+  },
+  "id_laporan": 204,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c73"
+  },
+  "id_laporan": 205,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c74"
+  },
+  "id_laporan": 206,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c75"
+  },
+  "id_laporan": 207,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c76"
+  },
+  "id_laporan": 208,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c77"
+  },
+  "id_laporan": 209,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c78"
+  },
+  "id_laporan": 210,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c79"
+  },
+  "id_laporan": 211,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c7a"
+  },
+  "id_laporan": 212,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c7b"
+  },
+  "id_laporan": 213,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c7c"
+  },
+  "id_laporan": 214,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c7d"
+  },
+  "id_laporan": 215,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c7e"
+  },
+  "id_laporan": 216,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c7f"
+  },
+  "id_laporan": 217,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c80"
+  },
+  "id_laporan": 218,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c81"
+  },
+  "id_laporan": 219,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c82"
+  },
+  "id_laporan": 220,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c83"
+  },
+  "id_laporan": 221,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c84"
+  },
+  "id_laporan": 222,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c85"
+  },
+  "id_laporan": 223,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c86"
+  },
+  "id_laporan": 224,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c87"
+  },
+  "id_laporan": 225,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c88"
+  },
+  "id_laporan": 226,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c89"
+  },
+  "id_laporan": 227,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c8a"
+  },
+  "id_laporan": 228,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c8b"
+  },
+  "id_laporan": 229,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c8c"
+  },
+  "id_laporan": 230,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c8d"
+  },
+  "id_laporan": 231,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c8e"
+  },
+  "id_laporan": 232,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c8f"
+  },
+  "id_laporan": 233,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c90"
+  },
+  "id_laporan": 234,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c91"
+  },
+  "id_laporan": 235,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c92"
+  },
+  "id_laporan": 236,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c93"
+  },
+  "id_laporan": 237,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c94"
+  },
+  "id_laporan": 238,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c95"
+  },
+  "id_laporan": 239,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c96"
+  },
+  "id_laporan": 240,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c97"
+  },
+  "id_laporan": 241,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c98"
+  },
+  "id_laporan": 242,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c99"
+  },
+  "id_laporan": 243,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c9a"
+  },
+  "id_laporan": 244,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c9b"
+  },
+  "id_laporan": 245,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c9c"
+  },
+  "id_laporan": 246,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c9d"
+  },
+  "id_laporan": 247,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c9e"
+  },
+  "id_laporan": 248,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581c9f"
+  },
+  "id_laporan": 249,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ca0"
+  },
+  "id_laporan": 250,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ca1"
+  },
+  "id_laporan": 251,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ca2"
+  },
+  "id_laporan": 252,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ca3"
+  },
+  "id_laporan": 253,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ca4"
+  },
+  "id_laporan": 254,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ca5"
+  },
+  "id_laporan": 255,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ca6"
+  },
+  "id_laporan": 256,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ca7"
+  },
+  "id_laporan": 257,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ca8"
+  },
+  "id_laporan": 258,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ca9"
+  },
+  "id_laporan": 259,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581caa"
+  },
+  "id_laporan": 260,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cab"
+  },
+  "id_laporan": 261,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cac"
+  },
+  "id_laporan": 262,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cad"
+  },
+  "id_laporan": 263,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cae"
+  },
+  "id_laporan": 264,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581caf"
+  },
+  "id_laporan": 265,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cb0"
+  },
+  "id_laporan": 266,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cb1"
+  },
+  "id_laporan": 267,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cb2"
+  },
+  "id_laporan": 268,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cb3"
+  },
+  "id_laporan": 269,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cb4"
+  },
+  "id_laporan": 270,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cb5"
+  },
+  "id_laporan": 271,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cb6"
+  },
+  "id_laporan": 272,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cb7"
+  },
+  "id_laporan": 273,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cb8"
+  },
+  "id_laporan": 274,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cb9"
+  },
+  "id_laporan": 275,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cba"
+  },
+  "id_laporan": 276,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cbb"
+  },
+  "id_laporan": 277,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cbc"
+  },
+  "id_laporan": 278,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cbd"
+  },
+  "id_laporan": 279,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cbe"
+  },
+  "id_laporan": 280,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cbf"
+  },
+  "id_laporan": 281,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cc0"
+  },
+  "id_laporan": 282,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cc1"
+  },
+  "id_laporan": 283,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cc2"
+  },
+  "id_laporan": 284,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cc3"
+  },
+  "id_laporan": 285,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cc4"
+  },
+  "id_laporan": 286,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cc5"
+  },
+  "id_laporan": 287,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cc6"
+  },
+  "id_laporan": 288,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cc7"
+  },
+  "id_laporan": 289,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cc8"
+  },
+  "id_laporan": 290,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cc9"
+  },
+  "id_laporan": 291,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cca"
+  },
+  "id_laporan": 292,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ccb"
+  },
+  "id_laporan": 293,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ccc"
+  },
+  "id_laporan": 294,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ccd"
+  },
+  "id_laporan": 295,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cce"
+  },
+  "id_laporan": 296,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581ccf"
+  },
+  "id_laporan": 297,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cd0"
+  },
+  "id_laporan": 298,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cd1"
+  },
+  "id_laporan": 299,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cd2"
+  },
+  "id_laporan": 300,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cd3"
+  },
+  "id_laporan": 301,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+},
+{
+  "_id": {
+    "$oid": "6b0ad088dfe9d2ae1f581cd4"
+  },
+  "id_laporan": 302,
+  "deskripsi_kerusakan": "DATA UJI",
+  "foto_bukti": null,
+  "tanggal_lapor": {
+    "$date": "2026-11-04T06:25:52.000Z"
+  },
+  "tingkat_urgensi": "Rendah",
+  "id_pengguna": 1,
+  "id_fasilitas": 1,
+  "perbaikan": [],
+  "penilaian": null,
+  "data_uji": true
+}]
